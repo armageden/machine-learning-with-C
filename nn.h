@@ -75,7 +75,7 @@ void mat_print(Mat m) {
     printf("\n");
   }
 }
-void mat_fill(Mat m, float val){
+void mat_fill(Mat m, float val){//fill the matrix with a value
   for (size_t i = 0; i < m.rows; ++i) {
     for (size_t j = 0; j < m.cols; ++j) {
       MAT_AT(m, i, j) = val;
