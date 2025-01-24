@@ -1,41 +1,38 @@
 # Machine Learning with C
 
-Welcome to **Machine Learning with C**! This project is a foundational exploration of machine learning concepts implemented in the C programming language, including simple neural networks and logic gates like OR, AND, and NAND. This repository is designed to showcase the implementation of basic neurons and logic gate operations, providing a hands-on understanding of neural computation and logical reasoning in machine learning.
+A collection of simple machine learning examples and logic gates, showcasing how to implement basic neural computations in the C language.
 
-## Table of Contents
-- [Introduction](#introduction)
-- [Features](#features)
-- [Installation](#installation)
-- [Usage](#usage)
+## Contents
+- [Overview](#overview)
+- [File Descriptions](#file-descriptions)
+- [Build & Run](#build--run)
 - [Project Structure](#project-structure)
-- [Examples](#examples)
-- [Future Work](#future-work)
-- [Contributing](#contributing)
 - [License](#license)
 
-## Introduction
+## Overview
+This project explores neural operations, gradient descent, and logic gate training (AND, OR, NAND, XOR). Written in C, it demonstrates fundamental ML principles at a low-level.
 
-# 🧠 Machine Learning with C
+## File Descriptions
+- **nn.c / nn.h**  
+  Demonstrates basic matrix operations (allocation, filling, summation).  
+- **xor.c**  
+  Implements a XOR network using multiple gates (OR, NAND, AND) combined.  
+- **gates.c**  
+  Trains standalone logic gates (NAND, AND, OR) using gradient descent.  
+- **twice.c**  
+  Learns a simple linear function (y=2x).  
+- **build.sh**  
+  Shell script compiling executables (clang).  
+- **.gitignore**  
+  Ignored files and directories.
 
-![C](https://img.shields.io/badge/Language-C-blue.svg)
-![License](https://img.shields.io/badge/License-MIT-green.svg)
-![Contributions](https://img.shields.io/badge/Contributions-Welcome-orange.svg)
+## Build & Run
+Clone this repo:
+```bash
+git clone https://github.com/your-username/machine-learning-with-C.git
+cd machine-learning-with-C
+```
 
-Welcome to **Machine Learning with C**! This project explores foundational machine learning concepts using the C programming language. By implementing single and double neurons and logic gates like OR, AND, and NAND, this repository serves as an accessible introduction to neural computation and logical reasoning in machine learning.
-
----
-
-## 🌟 Features
-
-- 🧩 **Single Neuron Implementation**: Basics of neuron processing in C
-- ⚡ **Double Neuron Implementation**: Two-neuron models for extended applications
-- 🔌 **Logic Gates**:
-  - **OR Gate**: Logical OR operations
-  - **AND Gate**: Logical AND operations
-  - **NAND Gate**: Complementary to AND logic
-  - **Compatibility Mode**: Use OR gates alongside AND and NAND for flexibility and experimentation
-
----
 # 📂 Project Structure
 
 ```plaintext
@@ -71,12 +68,4 @@ machine-learning-with-C
 Contributions are welcome! Please open an issue or submit a pull request for any improvements or feature additions.
 
 # 📄 License
-
-This project is licensed under the MIT License. See LICENSE for details.
-
-## Installation
-
-1. **Clone the Repository**:
-   ```bash
-   git clone https://github.com/yourusername/machine-learning-with-C.git
-   cd machine-learning-with-C
+All rights reserved. Any usage, distribution, or modification of this project, in whole or in part, is prohibited without explicit permission from the original author.
