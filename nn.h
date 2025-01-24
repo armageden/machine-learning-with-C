@@ -33,6 +33,7 @@ typedef struct {
 float rand_float(void);
 
 Mat mat_alloc(size_t rows, size_t cols);
+void mat_fill(Mat m, float val);
 void mat_rand(Mat m, float low, float high);
 void mat_dot(Mat dst, Mat a, Mat b);
 void mat_sum(Mat dst, Mat a);
@@ -74,7 +75,13 @@ void mat_print(Mat m) {
     printf("\n");
   }
 }
-
+void mat_fill(Mat m, float val){
+  for (size_t i = 0; i < m.rows; ++i) {
+    for (size_t j = 0; j < m.cols; ++j) {
+      MAT_AT(m, i, j) = val;
+    }
+  }
+}
 void mat_rand(Mat m, float low, float high) { // need to randomize this stuff
   for (size_t i = 0; i < m.rows; ++i) {
     for (size_t j = 0; j < m.cols; ++j) {
