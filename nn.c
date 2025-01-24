@@ -1,6 +1,7 @@
 #include "nn.h"
 #include <stdio.h>
 #include <time.h>
+#include <stdlib.h>
 #define NN_IMPLIMENTATION
 int main(void) {
   srand(time(0));
