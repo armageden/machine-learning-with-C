@@ -47,7 +47,7 @@ Mat mat_alloc(size_t rows, size_t cols) {//allocate memory for the matrix
   Mat m;
   m.rows = rows;
   m.cols = cols;
-  m.es = NN_MALLOC(sizeof(*m.es) * rows * cols);
+  m.es = NN_MALLOC(sizeof(*m.es) * rows * cols);//allocate memory for the matrix
   NN_ASSERT(m.es != NULL);
   return m;
 }
